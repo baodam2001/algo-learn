@@ -114,7 +114,7 @@ export const selectionSortGenerator: QuestionGenerator = {
 function generateStateAfterSteps(lang: Language, random: Random, permalink: string) {
   const kind: InputKind = random.choice(["letters", "numbers"] as const)
   const length = random.int(6, 8)
-  const k = random.int(2, 4)        // ask for the state after the 2nd, 3rd or 4th exchange
+  const k = random.int(2, 4) // ask for the state after the 2nd, 3rd or 4th exchange
 
   // We want an input where:
   // - the state after k exchanges is not sorted yet (otherwise it is too easy)

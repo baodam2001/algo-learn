@@ -2,11 +2,11 @@ import { exch, less, type SortValue } from "../utils.ts"
 
 /** One call of partition(): which subarray was partitioned and the result */
 export interface PartitionStep<T extends SortValue> {
-  lo: number    // first index of the partitioned subarray
-  hi: number    // last index of the partitioned subarray
-  j: number     // final position of the pivot
-  pivot: T      // the partitioning element v (it was at a[lo] before)
-  state: T[]    // snapshot of the whole array after this partitioning
+  lo: number // first index of the partitioned subarray
+  hi: number // last index of the partitioned subarray
+  j: number // final position of the pivot
+  pivot: T // the partitioning element v (it was at a[lo] before)
+  state: T[] // snapshot of the whole array after this partitioning
 }
 
 /**

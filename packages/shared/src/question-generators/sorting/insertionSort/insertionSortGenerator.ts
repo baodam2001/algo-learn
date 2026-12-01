@@ -119,7 +119,7 @@ export const insertionSortGenerator: QuestionGenerator = {
  */
 function generateStateAfterSteps(lang: Language, random: Random, permalink: string) {
   const kind: InputKind = random.choice(["letters", "numbers"] as const)
-  const length = random.int(6, 8)
+  const length = random.int(6, 8) // length of the array
   const k = random.int(2, 4) // ask for the state after the 2nd, 3rd or 4th pass
 
   // We want an input where:
